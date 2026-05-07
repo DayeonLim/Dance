@@ -1,4 +1,4 @@
- """
+"""
 DanceMirror Backend — server.py
 Requires: pip install flask flask-cors yt-dlp
 Run:       python server.py
